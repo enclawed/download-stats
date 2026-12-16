@@ -1,0 +1,4755 @@
+{
+ "about": "Daily clone counts of the enclawed account's public repositories (GitHub keeps them 14 days only) and npm download counts. Numbers only.",
+ "baselines": [
+  {
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "from": "2026-05-23",
+   "through": "2026-10-08",
+   "value": 6487
+  }
+ ],
+ "rows": [
+  {
+   "day": "2026-05-15",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 299
+  },
+  {
+   "day": "2026-05-16",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 7
+  },
+  {
+   "day": "2026-05-17",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 5
+  },
+  {
+   "day": "2026-05-18",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 3
+  },
+  {
+   "day": "2026-05-19",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 5
+  },
+  {
+   "day": "2026-05-20",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 6
+  },
+  {
+   "day": "2026-05-21",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 0
+  },
+  {
+   "day": "2026-05-22",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 288
+  },
+  {
+   "day": "2026-05-23",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 44
+  },
+  {
+   "day": "2026-05-24",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 19
+  },
+  {
+   "day": "2026-05-25",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 1044
+  },
+  {
+   "day": "2026-05-26",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 393
+  },
+  {
+   "day": "2026-05-27",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 194
+  },
+  {
+   "day": "2026-05-28",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 111
+  },
+  {
+   "day": "2026-05-29",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 88
+  },
+  {
+   "day": "2026-05-30",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 58
+  },
+  {
+   "day": "2026-05-31",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 11
+  },
+  {
+   "day": "2026-06-01",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 8
+  },
+  {
+   "day": "2026-06-02",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 10
+  },
+  {
+   "day": "2026-06-03",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 27
+  },
+  {
+   "day": "2026-06-04",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 23
+  },
+  {
+   "day": "2026-06-05",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 13
+  },
+  {
+   "day": "2026-06-06",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 13
+  },
+  {
+   "day": "2026-06-07",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 5
+  },
+  {
+   "day": "2026-06-08",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 9
+  },
+  {
+   "day": "2026-06-09",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 19
+  },
+  {
+   "day": "2026-06-10",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 17
+  },
+  {
+   "day": "2026-06-11",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 4
+  },
+  {
+   "day": "2026-06-12",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 3
+  },
+  {
+   "day": "2026-06-13",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 18
+  },
+  {
+   "day": "2026-06-14",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 4
+  },
+  {
+   "day": "2026-06-15",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 1
+  },
+  {
+   "day": "2026-06-16",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 6
+  },
+  {
+   "day": "2026-06-17",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 7
+  },
+  {
+   "day": "2026-06-18",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 12
+  },
+  {
+   "day": "2026-06-19",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 5
+  },
+  {
+   "day": "2026-06-20",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 2
+  },
+  {
+   "day": "2026-06-21",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 3
+  },
+  {
+   "day": "2026-06-22",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 0
+  },
+  {
+   "day": "2026-06-23",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 0
+  },
+  {
+   "day": "2026-06-24",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 8
+  },
+  {
+   "day": "2026-06-25",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 1
+  },
+  {
+   "day": "2026-06-26",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 5
+  },
+  {
+   "day": "2026-06-27",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 1
+  },
+  {
+   "day": "2026-06-28",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 10
+  },
+  {
+   "day": "2026-06-29",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 2
+  },
+  {
+   "day": "2026-06-30",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 9
+  },
+  {
+   "day": "2026-07-01",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 1
+  },
+  {
+   "day": "2026-07-02",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 11
+  },
+  {
+   "day": "2026-07-03",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 67
+  },
+  {
+   "day": "2026-07-04",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 0
+  },
+  {
+   "day": "2026-07-05",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 0
+  },
+  {
+   "day": "2026-07-06",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 3
+  },
+  {
+   "day": "2026-07-07",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 2
+  },
+  {
+   "day": "2026-07-08",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 1
+  },
+  {
+   "day": "2026-07-09",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 8
+  },
+  {
+   "day": "2026-07-10",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 7
+  },
+  {
+   "day": "2026-07-11",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 2
+  },
+  {
+   "day": "2026-07-12",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 0
+  },
+  {
+   "day": "2026-07-13",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 2
+  },
+  {
+   "day": "2026-07-14",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 0
+  },
+  {
+   "day": "2026-07-15",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 1
+  },
+  {
+   "day": "2026-07-16",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 0
+  },
+  {
+   "day": "2026-07-17",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 5
+  },
+  {
+   "day": "2026-07-18",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 2
+  },
+  {
+   "day": "2026-07-19",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 1
+  },
+  {
+   "day": "2026-07-20",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 1
+  },
+  {
+   "day": "2026-07-21",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 3
+  },
+  {
+   "day": "2026-07-22",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 3
+  },
+  {
+   "day": "2026-07-23",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 2
+  },
+  {
+   "day": "2026-07-24",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 4
+  },
+  {
+   "day": "2026-07-25",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 19
+  },
+  {
+   "day": "2026-07-26",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 2
+  },
+  {
+   "day": "2026-07-27",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 4
+  },
+  {
+   "day": "2026-07-28",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 3
+  },
+  {
+   "day": "2026-07-29",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 3
+  },
+  {
+   "day": "2026-07-30",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 3
+  },
+  {
+   "day": "2026-07-31",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 0
+  },
+  {
+   "day": "2026-08-01",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 0
+  },
+  {
+   "day": "2026-08-02",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 0
+  },
+  {
+   "day": "2026-08-03",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 0
+  },
+  {
+   "day": "2026-08-04",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 0
+  },
+  {
+   "day": "2026-08-05",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 0
+  },
+  {
+   "day": "2026-08-06",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 0
+  },
+  {
+   "day": "2026-08-07",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 8
+  },
+  {
+   "day": "2026-08-08",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 0
+  },
+  {
+   "day": "2026-08-09",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 2
+  },
+  {
+   "day": "2026-08-10",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 0
+  },
+  {
+   "day": "2026-08-11",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 8
+  },
+  {
+   "day": "2026-08-12",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 0
+  },
+  {
+   "day": "2026-08-13",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 3
+  },
+  {
+   "day": "2026-08-14",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 0
+  },
+  {
+   "day": "2026-08-15",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 8
+  },
+  {
+   "day": "2026-08-16",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 0
+  },
+  {
+   "day": "2026-08-17",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 2
+  },
+  {
+   "day": "2026-08-18",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 3
+  },
+  {
+   "day": "2026-08-19",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 3
+  },
+  {
+   "day": "2026-08-20",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 1
+  },
+  {
+   "day": "2026-08-21",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 2
+  },
+  {
+   "day": "2026-08-22",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 1
+  },
+  {
+   "day": "2026-08-23",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 0
+  },
+  {
+   "day": "2026-08-24",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 2
+  },
+  {
+   "day": "2026-08-25",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 2
+  },
+  {
+   "day": "2026-08-26",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 2
+  },
+  {
+   "day": "2026-08-27",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 2
+  },
+  {
+   "day": "2026-08-28",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 0
+  },
+  {
+   "day": "2026-08-29",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 7
+  },
+  {
+   "day": "2026-08-30",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 3
+  },
+  {
+   "day": "2026-08-31",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 6
+  },
+  {
+   "day": "2026-09-01",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 0
+  },
+  {
+   "day": "2026-09-02",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 12
+  },
+  {
+   "day": "2026-09-03",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 5
+  },
+  {
+   "day": "2026-09-04",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 0
+  },
+  {
+   "day": "2026-09-05",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 1
+  },
+  {
+   "day": "2026-09-06",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 2
+  },
+  {
+   "day": "2026-09-07",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 1
+  },
+  {
+   "day": "2026-09-08",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 0
+  },
+  {
+   "day": "2026-09-09",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 0
+  },
+  {
+   "day": "2026-09-10",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 8
+  },
+  {
+   "day": "2026-09-11",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 1
+  },
+  {
+   "day": "2026-09-12",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 0
+  },
+  {
+   "day": "2026-09-13",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 8
+  },
+  {
+   "day": "2026-09-14",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 0
+  },
+  {
+   "day": "2026-09-15",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 1
+  },
+  {
+   "day": "2026-09-16",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 4
+  },
+  {
+   "day": "2026-09-17",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 3
+  },
+  {
+   "day": "2026-09-18",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 3
+  },
+  {
+   "day": "2026-09-19",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 2
+  },
+  {
+   "day": "2026-09-20",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 1
+  },
+  {
+   "day": "2026-09-21",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 3
+  },
+  {
+   "day": "2026-09-22",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 2
+  },
+  {
+   "day": "2026-09-23",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 2
+  },
+  {
+   "day": "2026-09-24",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 5
+  },
+  {
+   "day": "2026-09-25",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 4
+  },
+  {
+   "day": "2026-09-26",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 42
+  },
+  {
+   "day": "2026-09-27",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 6
+  },
+  {
+   "day": "2026-09-28",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 7
+  },
+  {
+   "day": "2026-09-29",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 7
+  },
+  {
+   "day": "2026-09-30",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 26
+  },
+  {
+   "day": "2026-10-01",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 3
+  },
+  {
+   "day": "2026-10-02",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 13
+  },
+  {
+   "day": "2026-10-03",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 5
+  },
+  {
+   "day": "2026-10-04",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 3
+  },
+  {
+   "day": "2026-10-05",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 16
+  },
+  {
+   "day": "2026-10-06",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 15
+  },
+  {
+   "day": "2026-10-07",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 6
+  },
+  {
+   "day": "2026-10-08",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 8
+  },
+  {
+   "day": "2026-10-09",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 2
+  },
+  {
+   "day": "2026-10-09",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 12
+  },
+  {
+   "day": "2026-10-10",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 3
+  },
+  {
+   "day": "2026-10-10",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-10-10",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 9
+  },
+  {
+   "day": "2026-10-11",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 5
+  },
+  {
+   "day": "2026-10-11",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-10-11",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 24
+  },
+  {
+   "day": "2026-10-12",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 5
+  },
+  {
+   "day": "2026-10-12",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-10-12",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 24
+  },
+  {
+   "day": "2026-10-13",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-10-13",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-10-13",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 14
+  },
+  {
+   "day": "2026-10-14",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 6
+  },
+  {
+   "day": "2026-10-14",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-10-14",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 2
+  },
+  {
+   "day": "2026-10-14",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 3
+  },
+  {
+   "day": "2026-10-14",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 2
+  },
+  {
+   "day": "2026-10-14",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 64
+  },
+  {
+   "day": "2026-10-15",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 5
+  },
+  {
+   "day": "2026-10-15",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-10-15",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-10-15",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 2
+  },
+  {
+   "day": "2026-10-15",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-10-15",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 89
+  },
+  {
+   "day": "2026-10-16",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 11
+  },
+  {
+   "day": "2026-10-16",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-10-16",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-10-16",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-10-16",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-10-16",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 3
+  },
+  {
+   "day": "2026-10-17",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 10
+  },
+  {
+   "day": "2026-10-17",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-10-17",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-10-17",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 5
+  },
+  {
+   "day": "2026-10-17",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-10-17",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 3
+  },
+  {
+   "day": "2026-10-18",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 4
+  },
+  {
+   "day": "2026-10-18",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-10-18",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-10-18",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-10-18",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-10-18",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 5
+  },
+  {
+   "day": "2026-10-19",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 14
+  },
+  {
+   "day": "2026-10-19",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-10-19",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 4
+  },
+  {
+   "day": "2026-10-19",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 4
+  },
+  {
+   "day": "2026-10-19",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 3
+  },
+  {
+   "day": "2026-10-19",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 0
+  },
+  {
+   "day": "2026-10-20",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 181
+  },
+  {
+   "day": "2026-10-20",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-10-20",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-10-20",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 2
+  },
+  {
+   "day": "2026-10-20",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 3
+  },
+  {
+   "day": "2026-10-20",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 2
+  },
+  {
+   "day": "2026-10-21",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 33
+  },
+  {
+   "day": "2026-10-21",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-10-21",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-10-21",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-10-21",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-10-21",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 4
+  },
+  {
+   "day": "2026-10-22",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 2
+  },
+  {
+   "day": "2026-10-22",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-10-22",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-10-22",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 2
+  },
+  {
+   "day": "2026-10-22",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-10-22",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 4
+  },
+  {
+   "day": "2026-10-23",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 65
+  },
+  {
+   "day": "2026-10-23",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 34
+  },
+  {
+   "day": "2026-10-23",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-10-23",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 3
+  },
+  {
+   "day": "2026-10-23",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 2
+  },
+  {
+   "day": "2026-10-23",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 2
+  },
+  {
+   "day": "2026-10-24",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 75
+  },
+  {
+   "day": "2026-10-24",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 4
+  },
+  {
+   "day": "2026-10-24",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-10-24",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 4
+  },
+  {
+   "day": "2026-10-24",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-10-24",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 13
+  },
+  {
+   "day": "2026-10-25",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 7
+  },
+  {
+   "day": "2026-10-25",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 2
+  },
+  {
+   "day": "2026-10-25",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-10-25",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 2
+  },
+  {
+   "day": "2026-10-25",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-10-25",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 4
+  },
+  {
+   "day": "2026-10-26",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 14
+  },
+  {
+   "day": "2026-10-26",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-10-26",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 2
+  },
+  {
+   "day": "2026-10-26",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 4
+  },
+  {
+   "day": "2026-10-26",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-10-26",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 5
+  },
+  {
+   "day": "2026-10-27",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 37
+  },
+  {
+   "day": "2026-10-27",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 4
+  },
+  {
+   "day": "2026-10-27",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-10-27",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 5
+  },
+  {
+   "day": "2026-10-27",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-10-27",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 5
+  },
+  {
+   "day": "2026-10-28",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 18
+  },
+  {
+   "day": "2026-10-28",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 2
+  },
+  {
+   "day": "2026-10-28",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-10-28",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 5
+  },
+  {
+   "day": "2026-10-28",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-10-28",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 35
+  },
+  {
+   "day": "2026-10-29",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 29
+  },
+  {
+   "day": "2026-10-29",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-10-29",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-10-29",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 2
+  },
+  {
+   "day": "2026-10-29",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-10-29",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 15
+  },
+  {
+   "day": "2026-10-30",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 231
+  },
+  {
+   "day": "2026-10-30",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-10-30",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-10-30",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 12
+  },
+  {
+   "day": "2026-10-30",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-10-30",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 14
+  },
+  {
+   "day": "2026-10-31",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 247
+  },
+  {
+   "day": "2026-10-31",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 2
+  },
+  {
+   "day": "2026-10-31",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-10-31",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-10-31",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-10-31",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 3
+  },
+  {
+   "day": "2026-11-01",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 14
+  },
+  {
+   "day": "2026-11-01",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-01",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-01",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 20
+  },
+  {
+   "day": "2026-11-01",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-01",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 6
+  },
+  {
+   "day": "2026-11-02",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 19
+  },
+  {
+   "day": "2026-11-02",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 3
+  },
+  {
+   "day": "2026-11-02",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-02",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-11-02",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-02",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 14
+  },
+  {
+   "day": "2026-11-03",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 3
+  },
+  {
+   "day": "2026-11-03",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-03",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-03",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 3
+  },
+  {
+   "day": "2026-11-03",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-03",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 12
+  },
+  {
+   "day": "2026-11-04",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 3
+  },
+  {
+   "day": "2026-11-04",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-04",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-04",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 2
+  },
+  {
+   "day": "2026-11-04",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-04",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 6
+  },
+  {
+   "day": "2026-11-05",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 11
+  },
+  {
+   "day": "2026-11-05",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-11-05",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-05",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 3
+  },
+  {
+   "day": "2026-11-05",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-05",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 3
+  },
+  {
+   "day": "2026-11-06",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-11-06",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-06",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-06",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 3
+  },
+  {
+   "day": "2026-11-06",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-06",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 5
+  },
+  {
+   "day": "2026-11-07",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 3
+  },
+  {
+   "day": "2026-11-07",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-07",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-07",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-07",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-07",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 8
+  },
+  {
+   "day": "2026-11-08",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 8
+  },
+  {
+   "day": "2026-11-08",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-08",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-08",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-11-08",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-08",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 9
+  },
+  {
+   "day": "2026-11-09",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 2
+  },
+  {
+   "day": "2026-11-09",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-09",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-11-09",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-09",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-11-09",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 6
+  },
+  {
+   "day": "2026-11-10",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 10
+  },
+  {
+   "day": "2026-11-10",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-11-10",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-10",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 4
+  },
+  {
+   "day": "2026-11-10",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-10",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 4
+  },
+  {
+   "day": "2026-11-11",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 2
+  },
+  {
+   "day": "2026-11-11",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-11-11",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-11",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 4
+  },
+  {
+   "day": "2026-11-11",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-11",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 2
+  },
+  {
+   "day": "2026-11-12",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 4
+  },
+  {
+   "day": "2026-11-12",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-11-12",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-12",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 2
+  },
+  {
+   "day": "2026-11-12",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-12",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 9
+  },
+  {
+   "day": "2026-11-13",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 21
+  },
+  {
+   "day": "2026-11-13",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 2
+  },
+  {
+   "day": "2026-11-13",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-13",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 5
+  },
+  {
+   "day": "2026-11-13",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-11-13",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 4
+  },
+  {
+   "day": "2026-11-14",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 28
+  },
+  {
+   "day": "2026-11-14",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-14",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-14",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 2
+  },
+  {
+   "day": "2026-11-14",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 2
+  },
+  {
+   "day": "2026-11-14",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 5
+  },
+  {
+   "day": "2026-11-15",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 30
+  },
+  {
+   "day": "2026-11-15",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-15",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 3
+  },
+  {
+   "day": "2026-11-15",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 3
+  },
+  {
+   "day": "2026-11-15",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-15",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 10
+  },
+  {
+   "day": "2026-11-16",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 24
+  },
+  {
+   "day": "2026-11-16",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-16",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-16",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 2
+  },
+  {
+   "day": "2026-11-16",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-16",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 8
+  },
+  {
+   "day": "2026-11-17",
+   "source": "github:enclawed/enclawed-code",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-17",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-11-17",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-17",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-17",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 4
+  },
+  {
+   "day": "2026-11-17",
+   "source": "github:enclawed/OpenShell",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-17",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-17",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 8
+  },
+  {
+   "day": "2026-11-18",
+   "source": "github:enclawed/crowdcode",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-18",
+   "source": "github:enclawed/enclawed-code",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-18",
+   "source": "github:enclawed/enclawed-code-benchmark-reproduction",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-18",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 3
+  },
+  {
+   "day": "2026-11-18",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-18",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-18",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 5
+  },
+  {
+   "day": "2026-11-18",
+   "source": "github:enclawed/OpenShell",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-18",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-18",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 2
+  },
+  {
+   "day": "2026-11-19",
+   "source": "github:enclawed/codenclawed-bench",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-19",
+   "source": "github:enclawed/crowdcode",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-19",
+   "source": "github:enclawed/enclawed-code",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-19",
+   "source": "github:enclawed/enclawed-code-benchmark-reproduction",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-19",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 13
+  },
+  {
+   "day": "2026-11-19",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-11-19",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-19",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-11-19",
+   "source": "github:enclawed/OpenShell",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-19",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-19",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 2
+  },
+  {
+   "day": "2026-11-20",
+   "source": "github:enclawed/codenclawed-bench",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-20",
+   "source": "github:enclawed/crowdcode",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-20",
+   "source": "github:enclawed/enclawed-code",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-20",
+   "source": "github:enclawed/enclawed-code-benchmark-reproduction",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-20",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 3
+  },
+  {
+   "day": "2026-11-20",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-20",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-11-20",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 9
+  },
+  {
+   "day": "2026-11-20",
+   "source": "github:enclawed/OpenShell",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-11-20",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-20",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 1
+  },
+  {
+   "day": "2026-11-20",
+   "source": "npm:enclawed-code",
+   "metric": "downloads",
+   "value": 0
+  },
+  {
+   "day": "2026-11-21",
+   "source": "github:enclawed/codenclawed-bench",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-21",
+   "source": "github:enclawed/crowdcode",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-21",
+   "source": "github:enclawed/enclawed-code",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-21",
+   "source": "github:enclawed/enclawed-code-benchmark-reproduction",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-21",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 24
+  },
+  {
+   "day": "2026-11-21",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 9
+  },
+  {
+   "day": "2026-11-21",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 9
+  },
+  {
+   "day": "2026-11-21",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 13
+  },
+  {
+   "day": "2026-11-21",
+   "source": "github:enclawed/OpenShell",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-21",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 10
+  },
+  {
+   "day": "2026-11-21",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 0
+  },
+  {
+   "day": "2026-11-21",
+   "source": "npm:enclawed-code",
+   "metric": "downloads",
+   "value": 0
+  },
+  {
+   "day": "2026-11-22",
+   "source": "github:enclawed/codenclawed-bench",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-22",
+   "source": "github:enclawed/crowdcode",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-22",
+   "source": "github:enclawed/enclawed-code",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-22",
+   "source": "github:enclawed/enclawed-code-benchmark-reproduction",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-22",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 209
+  },
+  {
+   "day": "2026-11-22",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-22",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-22",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 4
+  },
+  {
+   "day": "2026-11-22",
+   "source": "github:enclawed/OpenShell",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-11-22",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-22",
+   "source": "github:enclawed/PCIexpress-KiCad",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-11-22",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 13
+  },
+  {
+   "day": "2026-11-22",
+   "source": "npm:enclawed-code",
+   "metric": "downloads",
+   "value": 0
+  },
+  {
+   "day": "2026-11-23",
+   "source": "github:enclawed/codenclawed-bench",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-23",
+   "source": "github:enclawed/crowdcode",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-23",
+   "source": "github:enclawed/enclawed-code",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-23",
+   "source": "github:enclawed/enclawed-code-benchmark-reproduction",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-23",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 205
+  },
+  {
+   "day": "2026-11-23",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 6
+  },
+  {
+   "day": "2026-11-23",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-23",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 2
+  },
+  {
+   "day": "2026-11-23",
+   "source": "github:enclawed/OpenShell",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-23",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-23",
+   "source": "github:enclawed/PCIexpress-KiCad",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-23",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 1
+  },
+  {
+   "day": "2026-11-23",
+   "source": "npm:enclawed-code",
+   "metric": "downloads",
+   "value": 0
+  },
+  {
+   "day": "2026-11-24",
+   "source": "github:enclawed/codenclawed-bench",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-24",
+   "source": "github:enclawed/crowdcode",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-24",
+   "source": "github:enclawed/enclawed-code",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-24",
+   "source": "github:enclawed/enclawed-code-benchmark-reproduction",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-24",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 5
+  },
+  {
+   "day": "2026-11-24",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-24",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-24",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-11-24",
+   "source": "github:enclawed/OpenShell",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-24",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-24",
+   "source": "github:enclawed/PCIexpress-KiCad",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-24",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 229
+  },
+  {
+   "day": "2026-11-24",
+   "source": "npm:enclawed-code",
+   "metric": "downloads",
+   "value": 0
+  },
+  {
+   "day": "2026-11-25",
+   "source": "github:enclawed/codenclawed-bench",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-25",
+   "source": "github:enclawed/crowdcode",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-25",
+   "source": "github:enclawed/enclawed-code",
+   "metric": "clones",
+   "value": 36
+  },
+  {
+   "day": "2026-11-25",
+   "source": "github:enclawed/enclawed-code-benchmark-reproduction",
+   "metric": "clones",
+   "value": 29
+  },
+  {
+   "day": "2026-11-25",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 219
+  },
+  {
+   "day": "2026-11-25",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-11-25",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-11-25",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 3
+  },
+  {
+   "day": "2026-11-25",
+   "source": "github:enclawed/OpenShell",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-25",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-11-25",
+   "source": "github:enclawed/PCIexpress-KiCad",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-25",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 468
+  },
+  {
+   "day": "2026-11-25",
+   "source": "npm:enclawed-code",
+   "metric": "downloads",
+   "value": 424
+  },
+  {
+   "day": "2026-11-26",
+   "source": "github:enclawed/codenclawed-bench",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-26",
+   "source": "github:enclawed/crowdcode",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-26",
+   "source": "github:enclawed/enclawed-code",
+   "metric": "clones",
+   "value": 33
+  },
+  {
+   "day": "2026-11-26",
+   "source": "github:enclawed/enclawed-code-benchmark-reproduction",
+   "metric": "clones",
+   "value": 176
+  },
+  {
+   "day": "2026-11-26",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 31
+  },
+  {
+   "day": "2026-11-26",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-26",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 2
+  },
+  {
+   "day": "2026-11-26",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 7
+  },
+  {
+   "day": "2026-11-26",
+   "source": "github:enclawed/OpenShell",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-26",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 2
+  },
+  {
+   "day": "2026-11-26",
+   "source": "github:enclawed/PCIexpress-KiCad",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-26",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 24
+  },
+  {
+   "day": "2026-11-26",
+   "source": "npm:enclawed-code",
+   "metric": "downloads",
+   "value": 29
+  },
+  {
+   "day": "2026-11-27",
+   "source": "github:enclawed/codenclawed-bench",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-27",
+   "source": "github:enclawed/crowdcode",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-27",
+   "source": "github:enclawed/enclawed-code",
+   "metric": "clones",
+   "value": 24
+  },
+  {
+   "day": "2026-11-27",
+   "source": "github:enclawed/enclawed-code-benchmark-reproduction",
+   "metric": "clones",
+   "value": 6
+  },
+  {
+   "day": "2026-11-27",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 14
+  },
+  {
+   "day": "2026-11-27",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-27",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-27",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 4
+  },
+  {
+   "day": "2026-11-27",
+   "source": "github:enclawed/OpenShell",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-27",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-27",
+   "source": "github:enclawed/PCIexpress-KiCad",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-27",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 219
+  },
+  {
+   "day": "2026-11-27",
+   "source": "npm:enclawed-code",
+   "metric": "downloads",
+   "value": 15
+  },
+  {
+   "day": "2026-11-28",
+   "source": "github:enclawed/codenclawed-bench",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-28",
+   "source": "github:enclawed/crowdcode",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-28",
+   "source": "github:enclawed/enclawed-code",
+   "metric": "clones",
+   "value": 40
+  },
+  {
+   "day": "2026-11-28",
+   "source": "github:enclawed/enclawed-code-benchmark-reproduction",
+   "metric": "clones",
+   "value": 2
+  },
+  {
+   "day": "2026-11-28",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 9
+  },
+  {
+   "day": "2026-11-28",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-11-28",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-28",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-11-28",
+   "source": "github:enclawed/OpenShell",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-28",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-28",
+   "source": "github:enclawed/PCIexpress-KiCad",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-28",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 458
+  },
+  {
+   "day": "2026-11-28",
+   "source": "npm:enclawed-code",
+   "metric": "downloads",
+   "value": 224
+  },
+  {
+   "day": "2026-11-29",
+   "source": "github:enclawed/codenclawed-bench",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-29",
+   "source": "github:enclawed/crowdcode",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-29",
+   "source": "github:enclawed/enclawed-code",
+   "metric": "clones",
+   "value": 5
+  },
+  {
+   "day": "2026-11-29",
+   "source": "github:enclawed/enclawed-code-benchmark-reproduction",
+   "metric": "clones",
+   "value": 16
+  },
+  {
+   "day": "2026-11-29",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 19
+  },
+  {
+   "day": "2026-11-29",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-29",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-29",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-29",
+   "source": "github:enclawed/OpenShell",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-29",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-29",
+   "source": "github:enclawed/PCIexpress-KiCad",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-29",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 356
+  },
+  {
+   "day": "2026-11-29",
+   "source": "npm:enclawed-code",
+   "metric": "downloads",
+   "value": 442
+  },
+  {
+   "day": "2026-11-30",
+   "source": "github:enclawed/codenclawed-bench",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-30",
+   "source": "github:enclawed/crowdcode",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-30",
+   "source": "github:enclawed/enclawed-code",
+   "metric": "clones",
+   "value": 8
+  },
+  {
+   "day": "2026-11-30",
+   "source": "github:enclawed/enclawed-code-benchmark-reproduction",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-11-30",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 26
+  },
+  {
+   "day": "2026-11-30",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-11-30",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-30",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 2
+  },
+  {
+   "day": "2026-11-30",
+   "source": "github:enclawed/OpenShell",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-30",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-30",
+   "source": "github:enclawed/PCIexpress-KiCad",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-11-30",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 272
+  },
+  {
+   "day": "2026-11-30",
+   "source": "npm:enclawed-code",
+   "metric": "downloads",
+   "value": 263
+  },
+  {
+   "day": "2026-12-01",
+   "source": "github:enclawed/codenclawed-bench",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-01",
+   "source": "github:enclawed/crowdcode",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-01",
+   "source": "github:enclawed/enclawed-code",
+   "metric": "clones",
+   "value": 15
+  },
+  {
+   "day": "2026-12-01",
+   "source": "github:enclawed/enclawed-code-benchmark-reproduction",
+   "metric": "clones",
+   "value": 3
+  },
+  {
+   "day": "2026-12-01",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 52
+  },
+  {
+   "day": "2026-12-01",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-01",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-01",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 5
+  },
+  {
+   "day": "2026-12-01",
+   "source": "github:enclawed/OpenShell",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-01",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-01",
+   "source": "github:enclawed/PCIexpress-KiCad",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-01",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 760
+  },
+  {
+   "day": "2026-12-01",
+   "source": "npm:enclawed-code",
+   "metric": "downloads",
+   "value": 329
+  },
+  {
+   "day": "2026-12-02",
+   "source": "github:enclawed/audit-record-contract",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-02",
+   "source": "github:enclawed/codenclawed-bench",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-02",
+   "source": "github:enclawed/crowdcode",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-02",
+   "source": "github:enclawed/download-stats",
+   "metric": "clones",
+   "value": 13
+  },
+  {
+   "day": "2026-12-02",
+   "source": "github:enclawed/enclawed-code",
+   "metric": "clones",
+   "value": 27
+  },
+  {
+   "day": "2026-12-02",
+   "source": "github:enclawed/enclawed-code-benchmark-reproduction",
+   "metric": "clones",
+   "value": 5
+  },
+  {
+   "day": "2026-12-02",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 91
+  },
+  {
+   "day": "2026-12-02",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-02",
+   "source": "github:enclawed/lammps",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-02",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-02",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 3
+  },
+  {
+   "day": "2026-12-02",
+   "source": "github:enclawed/OpenShell",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-02",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-02",
+   "source": "github:enclawed/orcadev-enclawed",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-02",
+   "source": "github:enclawed/PCIexpress-KiCad",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-02",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 1018
+  },
+  {
+   "day": "2026-12-02",
+   "source": "npm:enclawed-code",
+   "metric": "downloads",
+   "value": 684
+  },
+  {
+   "day": "2026-12-03",
+   "source": "github:enclawed/audit-record-contract",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-03",
+   "source": "github:enclawed/codenclawed-bench",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-03",
+   "source": "github:enclawed/crowdcode",
+   "metric": "clones",
+   "value": 32
+  },
+  {
+   "day": "2026-12-03",
+   "source": "github:enclawed/download-stats",
+   "metric": "clones",
+   "value": 8
+  },
+  {
+   "day": "2026-12-03",
+   "source": "github:enclawed/enclawed-code",
+   "metric": "clones",
+   "value": 40
+  },
+  {
+   "day": "2026-12-03",
+   "source": "github:enclawed/enclawed-code-benchmark-reproduction",
+   "metric": "clones",
+   "value": 4
+  },
+  {
+   "day": "2026-12-03",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 31
+  },
+  {
+   "day": "2026-12-03",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-03",
+   "source": "github:enclawed/lammps",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-03",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-03",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 3
+  },
+  {
+   "day": "2026-12-03",
+   "source": "github:enclawed/OpenShell",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-03",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-03",
+   "source": "github:enclawed/orcadev-enclawed",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-03",
+   "source": "github:enclawed/PCIexpress-KiCad",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-03",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 610
+  },
+  {
+   "day": "2026-12-03",
+   "source": "npm:enclawed-code",
+   "metric": "downloads",
+   "value": 820
+  },
+  {
+   "day": "2026-12-03",
+   "source": "npm:enclawed-crowdcode",
+   "metric": "downloads",
+   "value": 606
+  },
+  {
+   "day": "2026-12-04",
+   "source": "github:enclawed/audit-record-contract",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-04",
+   "source": "github:enclawed/codenclawed-bench",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-04",
+   "source": "github:enclawed/crowdcode",
+   "metric": "clones",
+   "value": 15
+  },
+  {
+   "day": "2026-12-04",
+   "source": "github:enclawed/download-stats",
+   "metric": "clones",
+   "value": 7
+  },
+  {
+   "day": "2026-12-04",
+   "source": "github:enclawed/enclawed-code",
+   "metric": "clones",
+   "value": 25
+  },
+  {
+   "day": "2026-12-04",
+   "source": "github:enclawed/enclawed-code-benchmark-reproduction",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-12-04",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 224
+  },
+  {
+   "day": "2026-12-04",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-04",
+   "source": "github:enclawed/lammps",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-04",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-04",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 5
+  },
+  {
+   "day": "2026-12-04",
+   "source": "github:enclawed/OpenShell",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-04",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-04",
+   "source": "github:enclawed/orcadev-enclawed",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-04",
+   "source": "github:enclawed/PCIexpress-KiCad",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-04",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 116
+  },
+  {
+   "day": "2026-12-04",
+   "source": "npm:enclawed-code",
+   "metric": "downloads",
+   "value": 103
+  },
+  {
+   "day": "2026-12-04",
+   "source": "npm:enclawed-crowdcode",
+   "metric": "downloads",
+   "value": 225
+  },
+  {
+   "day": "2026-12-05",
+   "source": "github:enclawed/audit-record-contract",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-05",
+   "source": "github:enclawed/codenclawed-bench",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-05",
+   "source": "github:enclawed/crowdcode",
+   "metric": "clones",
+   "value": 11
+  },
+  {
+   "day": "2026-12-05",
+   "source": "github:enclawed/download-stats",
+   "metric": "clones",
+   "value": 24
+  },
+  {
+   "day": "2026-12-05",
+   "source": "github:enclawed/enclawed-code",
+   "metric": "clones",
+   "value": 8
+  },
+  {
+   "day": "2026-12-05",
+   "source": "github:enclawed/enclawed-code-benchmark-reproduction",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-12-05",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 6
+  },
+  {
+   "day": "2026-12-05",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-12-05",
+   "source": "github:enclawed/lammps",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-05",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-05",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 3
+  },
+  {
+   "day": "2026-12-05",
+   "source": "github:enclawed/OpenShell",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-12-05",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-12-05",
+   "source": "github:enclawed/orcadev-enclawed",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-05",
+   "source": "github:enclawed/PCIexpress-KiCad",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-05",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 182
+  },
+  {
+   "day": "2026-12-05",
+   "source": "npm:enclawed-code",
+   "metric": "downloads",
+   "value": 82
+  },
+  {
+   "day": "2026-12-05",
+   "source": "npm:enclawed-crowdcode",
+   "metric": "downloads",
+   "value": 280
+  },
+  {
+   "day": "2026-12-06",
+   "source": "github:enclawed/audit-record-contract",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-06",
+   "source": "github:enclawed/codenclawed-bench",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-06",
+   "source": "github:enclawed/crowdcode",
+   "metric": "clones",
+   "value": 4
+  },
+  {
+   "day": "2026-12-06",
+   "source": "github:enclawed/download-stats",
+   "metric": "clones",
+   "value": 41
+  },
+  {
+   "day": "2026-12-06",
+   "source": "github:enclawed/enclawed-code",
+   "metric": "clones",
+   "value": 2
+  },
+  {
+   "day": "2026-12-06",
+   "source": "github:enclawed/enclawed-code-benchmark-reproduction",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-06",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 161
+  },
+  {
+   "day": "2026-12-06",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-06",
+   "source": "github:enclawed/lammps",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-06",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-12-06",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 8
+  },
+  {
+   "day": "2026-12-06",
+   "source": "github:enclawed/OpenShell",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-06",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-12-06",
+   "source": "github:enclawed/orcadev-enclawed",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-06",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 269
+  },
+  {
+   "day": "2026-12-06",
+   "source": "npm:enclawed-code",
+   "metric": "downloads",
+   "value": 56
+  },
+  {
+   "day": "2026-12-06",
+   "source": "npm:enclawed-crowdcode",
+   "metric": "downloads",
+   "value": 51
+  },
+  {
+   "day": "2026-12-07",
+   "source": "github:enclawed/audit-record-contract",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-07",
+   "source": "github:enclawed/codenclawed-bench",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-07",
+   "source": "github:enclawed/crowdcode",
+   "metric": "clones",
+   "value": 7
+  },
+  {
+   "day": "2026-12-07",
+   "source": "github:enclawed/download-stats",
+   "metric": "clones",
+   "value": 13
+  },
+  {
+   "day": "2026-12-07",
+   "source": "github:enclawed/enclawed-code",
+   "metric": "clones",
+   "value": 12
+  },
+  {
+   "day": "2026-12-07",
+   "source": "github:enclawed/enclawed-code-benchmark-reproduction",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-07",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 11
+  },
+  {
+   "day": "2026-12-07",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-07",
+   "source": "github:enclawed/lammps",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-07",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-07",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-07",
+   "source": "github:enclawed/OpenShell",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-07",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-07",
+   "source": "github:enclawed/orcadev-enclawed",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-07",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 115
+  },
+  {
+   "day": "2026-12-07",
+   "source": "npm:enclawed-code",
+   "metric": "downloads",
+   "value": 134
+  },
+  {
+   "day": "2026-12-07",
+   "source": "npm:enclawed-crowdcode",
+   "metric": "downloads",
+   "value": 216
+  },
+  {
+   "day": "2026-12-08",
+   "source": "github:enclawed/audit-record-contract",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-08",
+   "source": "github:enclawed/codenclawed-bench",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-08",
+   "source": "github:enclawed/crowdcode",
+   "metric": "clones",
+   "value": 6
+  },
+  {
+   "day": "2026-12-08",
+   "source": "github:enclawed/download-stats",
+   "metric": "clones",
+   "value": 35
+  },
+  {
+   "day": "2026-12-08",
+   "source": "github:enclawed/enclawed-code",
+   "metric": "clones",
+   "value": 22
+  },
+  {
+   "day": "2026-12-08",
+   "source": "github:enclawed/enclawed-code-benchmark-reproduction",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-08",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 14
+  },
+  {
+   "day": "2026-12-08",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-12-08",
+   "source": "github:enclawed/lammps",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-08",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-08",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 4
+  },
+  {
+   "day": "2026-12-08",
+   "source": "github:enclawed/OpenShell",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-08",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-08",
+   "source": "github:enclawed/orcadev-enclawed",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-08",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 208
+  },
+  {
+   "day": "2026-12-08",
+   "source": "npm:enclawed-code",
+   "metric": "downloads",
+   "value": 228
+  },
+  {
+   "day": "2026-12-08",
+   "source": "npm:enclawed-crowdcode",
+   "metric": "downloads",
+   "value": 53
+  },
+  {
+   "day": "2026-12-09",
+   "source": "github:enclawed/audit-record-contract",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-09",
+   "source": "github:enclawed/codenclawed-bench",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-09",
+   "source": "github:enclawed/crowdcode",
+   "metric": "clones",
+   "value": 2
+  },
+  {
+   "day": "2026-12-09",
+   "source": "github:enclawed/download-stats",
+   "metric": "clones",
+   "value": 10
+  },
+  {
+   "day": "2026-12-09",
+   "source": "github:enclawed/enclawed-code",
+   "metric": "clones",
+   "value": 22
+  },
+  {
+   "day": "2026-12-09",
+   "source": "github:enclawed/enclawed-code-benchmark-reproduction",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-09",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 6
+  },
+  {
+   "day": "2026-12-09",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-09",
+   "source": "github:enclawed/lammps",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-09",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-12-09",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 2
+  },
+  {
+   "day": "2026-12-09",
+   "source": "github:enclawed/OpenShell",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-09",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-12-09",
+   "source": "github:enclawed/orcadev-enclawed",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-09",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 61
+  },
+  {
+   "day": "2026-12-09",
+   "source": "npm:enclawed-code",
+   "metric": "downloads",
+   "value": 438
+  },
+  {
+   "day": "2026-12-09",
+   "source": "npm:enclawed-crowdcode",
+   "metric": "downloads",
+   "value": 9
+  },
+  {
+   "day": "2026-12-10",
+   "source": "github:enclawed/audit-record-contract",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-10",
+   "source": "github:enclawed/codenclawed-bench",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-10",
+   "source": "github:enclawed/crowdcode",
+   "metric": "clones",
+   "value": 10
+  },
+  {
+   "day": "2026-12-10",
+   "source": "github:enclawed/download-stats",
+   "metric": "clones",
+   "value": 24
+  },
+  {
+   "day": "2026-12-10",
+   "source": "github:enclawed/enclawed-code",
+   "metric": "clones",
+   "value": 40
+  },
+  {
+   "day": "2026-12-10",
+   "source": "github:enclawed/enclawed-code-benchmark-reproduction",
+   "metric": "clones",
+   "value": 4
+  },
+  {
+   "day": "2026-12-10",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 553
+  },
+  {
+   "day": "2026-12-10",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-10",
+   "source": "github:enclawed/lammps",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-10",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-10",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-10",
+   "source": "github:enclawed/OpenShell",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-10",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-10",
+   "source": "github:enclawed/orcadev-enclawed",
+   "metric": "clones",
+   "value": 16
+  },
+  {
+   "day": "2026-12-10",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 531
+  },
+  {
+   "day": "2026-12-10",
+   "source": "npm:enclawed-code",
+   "metric": "downloads",
+   "value": 486
+  },
+  {
+   "day": "2026-12-10",
+   "source": "npm:enclawed-crowdcode",
+   "metric": "downloads",
+   "value": 1008
+  },
+  {
+   "day": "2026-12-11",
+   "source": "github:enclawed/audit-record-contract",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-11",
+   "source": "github:enclawed/codenclawed-bench",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-11",
+   "source": "github:enclawed/crowdcode",
+   "metric": "clones",
+   "value": 31
+  },
+  {
+   "day": "2026-12-11",
+   "source": "github:enclawed/download-stats",
+   "metric": "clones",
+   "value": 10
+  },
+  {
+   "day": "2026-12-11",
+   "source": "github:enclawed/enclawed-code",
+   "metric": "clones",
+   "value": 44
+  },
+  {
+   "day": "2026-12-11",
+   "source": "github:enclawed/enclawed-code-benchmark-reproduction",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-11",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 58
+  },
+  {
+   "day": "2026-12-11",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 2
+  },
+  {
+   "day": "2026-12-11",
+   "source": "github:enclawed/lammps",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-11",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-11",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 2
+  },
+  {
+   "day": "2026-12-11",
+   "source": "github:enclawed/OpenShell",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-11",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-11",
+   "source": "github:enclawed/orcadev-enclawed",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-12-11",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 499
+  },
+  {
+   "day": "2026-12-11",
+   "source": "npm:enclawed-code",
+   "metric": "downloads",
+   "value": 437
+  },
+  {
+   "day": "2026-12-11",
+   "source": "npm:enclawed-crowdcode",
+   "metric": "downloads",
+   "value": 1635
+  },
+  {
+   "day": "2026-12-12",
+   "source": "github:enclawed/audit-record-contract",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-12",
+   "source": "github:enclawed/codenclawed-bench",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-12",
+   "source": "github:enclawed/crowdcode",
+   "metric": "clones",
+   "value": 16
+  },
+  {
+   "day": "2026-12-12",
+   "source": "github:enclawed/download-stats",
+   "metric": "clones",
+   "value": 24
+  },
+  {
+   "day": "2026-12-12",
+   "source": "github:enclawed/enclawed-code",
+   "metric": "clones",
+   "value": 22
+  },
+  {
+   "day": "2026-12-12",
+   "source": "github:enclawed/enclawed-code-benchmark-reproduction",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-12-12",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 50
+  },
+  {
+   "day": "2026-12-12",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-12",
+   "source": "github:enclawed/lammps",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-12",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-12",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-12",
+   "source": "github:enclawed/OpenShell",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-12",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-12",
+   "source": "github:enclawed/orcadev-enclawed",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-12-12",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 123
+  },
+  {
+   "day": "2026-12-12",
+   "source": "npm:enclawed-code",
+   "metric": "downloads",
+   "value": 100
+  },
+  {
+   "day": "2026-12-12",
+   "source": "npm:enclawed-crowdcode",
+   "metric": "downloads",
+   "value": 158
+  },
+  {
+   "day": "2026-12-13",
+   "source": "github:enclawed/audit-record-contract",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-13",
+   "source": "github:enclawed/codenclawed-bench",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-13",
+   "source": "github:enclawed/crowdcode",
+   "metric": "clones",
+   "value": 13
+  },
+  {
+   "day": "2026-12-13",
+   "source": "github:enclawed/download-stats",
+   "metric": "clones",
+   "value": 11
+  },
+  {
+   "day": "2026-12-13",
+   "source": "github:enclawed/enclawed-code",
+   "metric": "clones",
+   "value": 8
+  },
+  {
+   "day": "2026-12-13",
+   "source": "github:enclawed/enclawed-code-benchmark-reproduction",
+   "metric": "clones",
+   "value": 4
+  },
+  {
+   "day": "2026-12-13",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 10
+  },
+  {
+   "day": "2026-12-13",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-12-13",
+   "source": "github:enclawed/lammps",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-12-13",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-12-13",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-12-13",
+   "source": "github:enclawed/OpenShell",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-13",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-12-13",
+   "source": "github:enclawed/orcadev-enclawed",
+   "metric": "clones",
+   "value": 3
+  },
+  {
+   "day": "2026-12-13",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 211
+  },
+  {
+   "day": "2026-12-13",
+   "source": "npm:enclawed-code",
+   "metric": "downloads",
+   "value": 50
+  },
+  {
+   "day": "2026-12-13",
+   "source": "npm:enclawed-crowdcode",
+   "metric": "downloads",
+   "value": 92
+  },
+  {
+   "day": "2026-12-14",
+   "source": "github:enclawed/audit-record-contract",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-14",
+   "source": "github:enclawed/codenclawed-bench",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-14",
+   "source": "github:enclawed/crowdcode",
+   "metric": "clones",
+   "value": 4
+  },
+  {
+   "day": "2026-12-14",
+   "source": "github:enclawed/download-stats",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-12-14",
+   "source": "github:enclawed/enclawed-code",
+   "metric": "clones",
+   "value": 7
+  },
+  {
+   "day": "2026-12-14",
+   "source": "github:enclawed/enclawed-code-benchmark-reproduction",
+   "metric": "clones",
+   "value": 4
+  },
+  {
+   "day": "2026-12-14",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 123
+  },
+  {
+   "day": "2026-12-14",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-14",
+   "source": "github:enclawed/lammps",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-14",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-12-14",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-14",
+   "source": "github:enclawed/OpenShell",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-12-14",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-14",
+   "source": "github:enclawed/orcadev-enclawed",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-14",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 247
+  },
+  {
+   "day": "2026-12-14",
+   "source": "npm:enclawed-code",
+   "metric": "downloads",
+   "value": 149
+  },
+  {
+   "day": "2026-12-14",
+   "source": "npm:enclawed-crowdcode",
+   "metric": "downloads",
+   "value": 135
+  },
+  {
+   "day": "2026-12-15",
+   "source": "github:enclawed/audit-record-contract",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-12-15",
+   "source": "github:enclawed/codenclawed-bench",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-15",
+   "source": "github:enclawed/crowdcode",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-15",
+   "source": "github:enclawed/download-stats",
+   "metric": "clones",
+   "value": 11
+  },
+  {
+   "day": "2026-12-15",
+   "source": "github:enclawed/enclawed-code",
+   "metric": "clones",
+   "value": 4
+  },
+  {
+   "day": "2026-12-15",
+   "source": "github:enclawed/enclawed-code-benchmark-reproduction",
+   "metric": "clones",
+   "value": 2
+  },
+  {
+   "day": "2026-12-15",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 6
+  },
+  {
+   "day": "2026-12-15",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-15",
+   "source": "github:enclawed/lammps",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-15",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 2
+  },
+  {
+   "day": "2026-12-15",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 3
+  },
+  {
+   "day": "2026-12-15",
+   "source": "github:enclawed/OpenShell",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-15",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-12-15",
+   "source": "github:enclawed/orcadev-enclawed",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-15",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 29
+  },
+  {
+   "day": "2026-12-15",
+   "source": "npm:enclawed-code",
+   "metric": "downloads",
+   "value": 16
+  },
+  {
+   "day": "2026-12-15",
+   "source": "npm:enclawed-crowdcode",
+   "metric": "downloads",
+   "value": 57
+  },
+  {
+   "day": "2026-12-16",
+   "source": "github:enclawed/codenclawed-bench",
+   "metric": "clones",
+   "value": 0
+  }
+ ],
+ "updated": "2026-12-16T18:45:32.462Z"
+}

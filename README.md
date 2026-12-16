@@ -1,3 +1,3 @@
 # Download counts for Enclawed and Enclawed Code
 `downloads.csv` has one row per day: the date (UTC), then cumulative totals as of that date: GitHub clones of Enclawed (since tracking began), npm downloads of `enclawed` (since first publication), GitHub clones of Enclawed Code, and npm downloads of `enclawed-code`.
-It is updated automatically once a day.
+It is updated automatically twice a day by this repository's own workflow (`.github/workflows/collect.yml`), from GitHub's clone counts of the enclawed account's public repositories and npm's public download counts. `data/history.json` keeps the daily counts (GitHub keeps clone counts for 14 days only).
