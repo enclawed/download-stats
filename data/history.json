@@ -7,6 +7,14 @@
    "from": "2026-05-23",
    "through": "2026-10-08",
    "value": 6487
+  },
+  {
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "from": "2026-10-15",
+   "through": "2026-10-15",
+   "value": 1456,
+   "origin": "Downloads of omcp the day after its launch that GitHub's traffic counts never recorded (owner's count, added 2026-12-16)."
   }
  ],
  "rows": [

@@ -87,7 +87,9 @@ writeFileSync(FILE, JSON.stringify(history, null, 1) + "\n");
 // The totals enclawed.com shows, in one small file it reads.
 const total = (source, metric) =>
   history.rows.filter((r) => r.source === source && r.metric === metric).reduce((n, r) => n + r.value, 0);
-const base = history.baselines.filter((b) => b.source === `github:${CORE}` && b.metric === "clones").reduce((n, b) => n + b.value, 0);
+// Counts from before tracking (or that GitHub never recorded), per source.
+const baseOf = (source, metric) => history.baselines.filter((b) => b.source === source && b.metric === metric).reduce((n, b) => n + b.value, 0);
+const base = baseOf(`github:${CORE}`, "clones");
 const summary = {
   updated: history.updated,
   since: "2026-05",
@@ -105,7 +107,7 @@ const summary = {
     clones: total("github:enclawed/crowdcode", "clones"),
   },
   // omcp is an Enclawed open project too; its clones join the homepage total.
-  omcpClones: total("github:enclawed/omcp", "clones"),
+  omcpClones: baseOf("github:enclawed/omcp", "clones") + total("github:enclawed/omcp", "clones"),
   repos: Object.fromEntries(
     tracked.map((repo) => [
       repo,
