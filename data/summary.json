@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T19:29:26.878Z",
+ "updated": "2026-12-16T19:56:45.589Z",
  "since": "2026-05",
  "clones": 9851,
  "npmDownloads": 10766,
@@ -12,7 +12,7 @@
   "npmDownloads": 4525,
   "clones": 151
  },
- "omcpClones": 207,
+ "omcpClones": 1663,
  "repos": {
   "enclawed/OpenShell": {
    "clones": 4
