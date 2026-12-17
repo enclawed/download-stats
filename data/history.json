@@ -4862,9 +4862,33 @@
   },
   {
    "day": "2026-12-16",
+   "source": "github:enclawed/lammps",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-16",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-16",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 4
+  },
+  {
+   "day": "2026-12-16",
    "source": "github:enclawed/OpenShell",
    "metric": "clones",
    "value": 0
+  },
+  {
+   "day": "2026-12-16",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 1
   },
   {
    "day": "2026-12-16",
@@ -4903,5 +4927,5 @@
    "value": 0
   }
  ],
- "updated": "2026-12-17T12:57:48.636Z"
+ "updated": "2026-12-17T22:01:54.232Z"
 }

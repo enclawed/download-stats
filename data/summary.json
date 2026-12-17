@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T12:57:48.636Z",
+ "updated": "2026-12-17T22:01:54.232Z",
  "since": "2026-05",
  "clones": 9860,
  "npmDownloads": 10813,
@@ -12,7 +12,7 @@
   "npmDownloads": 4598,
   "clones": 153
  },
- "omcpClones": 1663,
+ "omcpClones": 1667,
  "repos": {
   "enclawed/OpenShell": {
    "clones": 4
@@ -51,10 +51,10 @@
    "clones": 37
   },
   "enclawed/omcp": {
-   "clones": 207
+   "clones": 211
   },
   "enclawed/openshell-enclawed-sandbox": {
-   "clones": 39
+   "clones": 40
   },
   "enclawed/orcadev-enclawed": {
    "clones": 21
