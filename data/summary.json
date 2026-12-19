@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-18T21:56:29.911Z",
+ "updated": "2026-12-19T11:58:57.834Z",
  "since": "2026-05",
- "clones": 9870,
- "npmDownloads": 10864,
+ "clones": 9882,
+ "npmDownloads": 10921,
  "enclawedCode": {
-  "npmDownloads": 5613,
-  "clones": 449
+  "npmDownloads": 5653,
+  "clones": 453
  },
  "harnessClones": 82,
  "crowdcode": {
-  "npmDownloads": 4676,
-  "clones": 155
+  "npmDownloads": 4723,
+  "clones": 157
  },
  "omcpClones": 1667,
  "repos": {
@@ -27,19 +27,19 @@
    "clones": 0
   },
   "enclawed/crowdcode": {
-   "clones": 155
+   "clones": 157
   },
   "enclawed/download-stats": {
-   "clones": 274
+   "clones": 281
   },
   "enclawed/enclawed-code": {
-   "clones": 449
+   "clones": 453
   },
   "enclawed/enclawed-code-benchmark-reproduction": {
-   "clones": 260
+   "clones": 263
   },
   "enclawed/enclawed-oss": {
-   "clones": 3383
+   "clones": 3395
   },
   "enclawed/hpc-agentic-swarm-reproduction": {
    "clones": 82
@@ -57,7 +57,7 @@
    "clones": 40
   },
   "enclawed/orcadev-enclawed": {
-   "clones": 22
+   "clones": 23
   }
  },
  "notTracked": []
