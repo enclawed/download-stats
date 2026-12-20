@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-20T12:08:19.829Z",
+ "updated": "2026-12-20T21:33:47.464Z",
  "since": "2026-05",
- "clones": 9882,
+ "clones": 9888,
  "npmDownloads": 10945,
  "enclawedCode": {
   "npmDownloads": 5671,
@@ -39,7 +39,7 @@
    "clones": 266
   },
   "enclawed/enclawed-oss": {
-   "clones": 3395
+   "clones": 3401
   },
   "enclawed/hpc-agentic-swarm-reproduction": {
    "clones": 82

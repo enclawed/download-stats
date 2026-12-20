@@ -5174,6 +5174,12 @@
   },
   {
    "day": "2026-12-19",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 6
+  },
+  {
+   "day": "2026-12-19",
    "source": "github:enclawed/hpc-agentic-swarm-reproduction",
    "metric": "clones",
    "value": 0
@@ -5245,5 +5251,5 @@
    "value": 0
   }
  ],
- "updated": "2026-12-20T12:08:19.829Z"
+ "updated": "2026-12-20T21:33:47.464Z"
 }
