@@ -5570,10 +5570,52 @@
   },
   {
    "day": "2026-12-23",
+   "source": "github:enclawed/audit-record-contract",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-23",
+   "source": "github:enclawed/codenclawed-bench",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-23",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 5
+  },
+  {
+   "day": "2026-12-23",
+   "source": "github:enclawed/OpenShell",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-23",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 17
+  },
+  {
+   "day": "2026-12-23",
+   "source": "npm:enclawed-code",
+   "metric": "downloads",
+   "value": 8
+  },
+  {
+   "day": "2026-12-23",
+   "source": "npm:enclawed-crowdcode",
+   "metric": "downloads",
+   "value": 30
+  },
+  {
+   "day": "2026-12-24",
    "source": "github:enclawed/codenclawed-bench",
    "metric": "clones",
    "value": 0
   }
  ],
- "updated": "2026-12-23T22:54:08.966Z"
+ "updated": "2026-12-24T13:48:05.932Z"
 }

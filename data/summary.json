@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-23T22:54:08.966Z",
+ "updated": "2026-12-24T13:48:05.932Z",
  "since": "2026-05",
  "clones": 9919,
- "npmDownloads": 10987,
+ "npmDownloads": 11004,
  "enclawedCode": {
-  "npmDownloads": 5684,
+  "npmDownloads": 5692,
   "clones": 463
  },
  "harnessClones": 85,
  "crowdcode": {
-  "npmDownloads": 5588,
+  "npmDownloads": 5618,
   "clones": 191
  },
- "omcpClones": 1680,
+ "omcpClones": 1685,
  "repos": {
   "enclawed/OpenShell": {
    "clones": 5
@@ -51,7 +51,7 @@
    "clones": 39
   },
   "enclawed/omcp": {
-   "clones": 224
+   "clones": 229
   },
   "enclawed/openshell-enclawed-sandbox": {
    "clones": 45
