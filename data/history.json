@@ -5582,6 +5582,54 @@
   },
   {
    "day": "2026-12-23",
+   "source": "github:enclawed/crowdcode",
+   "metric": "clones",
+   "value": 2
+  },
+  {
+   "day": "2026-12-23",
+   "source": "github:enclawed/download-stats",
+   "metric": "clones",
+   "value": 7
+  },
+  {
+   "day": "2026-12-23",
+   "source": "github:enclawed/enclawed-code",
+   "metric": "clones",
+   "value": 2
+  },
+  {
+   "day": "2026-12-23",
+   "source": "github:enclawed/enclawed-code-benchmark-reproduction",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-23",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 14
+  },
+  {
+   "day": "2026-12-23",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-23",
+   "source": "github:enclawed/lammps",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-23",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-23",
    "source": "github:enclawed/omcp",
    "metric": "clones",
    "value": 5
@@ -5591,6 +5639,24 @@
    "source": "github:enclawed/OpenShell",
    "metric": "clones",
    "value": 0
+  },
+  {
+   "day": "2026-12-23",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-23",
+   "source": "github:enclawed/orcadev-enclawed",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-23",
+   "source": "github:enclawed/PCIexpress-KiCad",
+   "metric": "clones",
+   "value": 2
   },
   {
    "day": "2026-12-23",
@@ -5612,10 +5678,118 @@
   },
   {
    "day": "2026-12-24",
+   "source": "github:enclawed/audit-record-contract",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-24",
+   "source": "github:enclawed/codenclawed-bench",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-24",
+   "source": "github:enclawed/crowdcode",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-12-24",
+   "source": "github:enclawed/download-stats",
+   "metric": "clones",
+   "value": 15
+  },
+  {
+   "day": "2026-12-24",
+   "source": "github:enclawed/enclawed-code",
+   "metric": "clones",
+   "value": 3
+  },
+  {
+   "day": "2026-12-24",
+   "source": "github:enclawed/enclawed-code-benchmark-reproduction",
+   "metric": "clones",
+   "value": 2
+  },
+  {
+   "day": "2026-12-24",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 179
+  },
+  {
+   "day": "2026-12-24",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-12-24",
+   "source": "github:enclawed/lammps",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-24",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-24",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 9
+  },
+  {
+   "day": "2026-12-24",
+   "source": "github:enclawed/OpenShell",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-24",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-24",
+   "source": "github:enclawed/orcadev-enclawed",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-12-24",
+   "source": "github:enclawed/PCIexpress-KiCad",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-12-24",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 74
+  },
+  {
+   "day": "2026-12-24",
+   "source": "npm:enclawed-code",
+   "metric": "downloads",
+   "value": 24
+  },
+  {
+   "day": "2026-12-24",
+   "source": "npm:enclawed-crowdcode",
+   "metric": "downloads",
+   "value": 52
+  },
+  {
+   "day": "2026-12-25",
    "source": "github:enclawed/codenclawed-bench",
    "metric": "clones",
    "value": 0
   }
  ],
- "updated": "2026-12-24T22:50:24.051Z"
+ "updated": "2026-12-25T13:41:10.951Z"
 }
