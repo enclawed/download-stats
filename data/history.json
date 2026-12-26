@@ -5786,10 +5786,118 @@
   },
   {
    "day": "2026-12-25",
+   "source": "github:enclawed/audit-record-contract",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-25",
+   "source": "github:enclawed/codenclawed-bench",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-25",
+   "source": "github:enclawed/crowdcode",
+   "metric": "clones",
+   "value": 2
+  },
+  {
+   "day": "2026-12-25",
+   "source": "github:enclawed/download-stats",
+   "metric": "clones",
+   "value": 26
+  },
+  {
+   "day": "2026-12-25",
+   "source": "github:enclawed/enclawed-code",
+   "metric": "clones",
+   "value": 2
+  },
+  {
+   "day": "2026-12-25",
+   "source": "github:enclawed/enclawed-code-benchmark-reproduction",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-12-25",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 13
+  },
+  {
+   "day": "2026-12-25",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 2
+  },
+  {
+   "day": "2026-12-25",
+   "source": "github:enclawed/lammps",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-12-25",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 3
+  },
+  {
+   "day": "2026-12-25",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-25",
+   "source": "github:enclawed/OpenShell",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-12-25",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 2
+  },
+  {
+   "day": "2026-12-25",
+   "source": "github:enclawed/orcadev-enclawed",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-25",
+   "source": "github:enclawed/PCIexpress-KiCad",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-25",
+   "source": "npm:enclawed",
+   "metric": "downloads",
+   "value": 19
+  },
+  {
+   "day": "2026-12-25",
+   "source": "npm:enclawed-code",
+   "metric": "downloads",
+   "value": 235
+  },
+  {
+   "day": "2026-12-25",
+   "source": "npm:enclawed-crowdcode",
+   "metric": "downloads",
+   "value": 10
+  },
+  {
+   "day": "2026-12-26",
    "source": "github:enclawed/codenclawed-bench",
    "metric": "clones",
    "value": 0
   }
  ],
- "updated": "2026-12-25T22:50:38.076Z"
+ "updated": "2026-12-26T12:57:31.872Z"
 }
