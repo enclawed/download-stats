@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-26T21:46:09.690Z",
+ "updated": "2026-12-27T13:10:22.122Z",
  "since": "2026-05",
- "clones": 10125,
- "npmDownloads": 11097,
+ "clones": 10152,
+ "npmDownloads": 11439,
  "enclawedCode": {
-  "npmDownloads": 5951,
-  "clones": 470
+  "npmDownloads": 6039,
+  "clones": 474
  },
- "harnessClones": 88,
+ "harnessClones": 89,
  "crowdcode": {
-  "npmDownloads": 5680,
-  "clones": 196
+  "npmDownloads": 5942,
+  "clones": 203
  },
- "omcpClones": 1694,
+ "omcpClones": 1698,
  "repos": {
   "enclawed/OpenShell": {
    "clones": 6
@@ -27,34 +27,34 @@
    "clones": 0
   },
   "enclawed/crowdcode": {
-   "clones": 196
+   "clones": 203
   },
   "enclawed/download-stats": {
-   "clones": 396
+   "clones": 411
   },
   "enclawed/enclawed-code": {
-   "clones": 470
+   "clones": 474
   },
   "enclawed/enclawed-code-benchmark-reproduction": {
-   "clones": 274
+   "clones": 276
   },
   "enclawed/enclawed-oss": {
-   "clones": 3638
+   "clones": 3665
   },
   "enclawed/hpc-agentic-swarm-reproduction": {
-   "clones": 88
+   "clones": 89
   },
   "enclawed/lammps": {
    "clones": 2
   },
   "enclawed/mxc-enclawed-sandbox": {
-   "clones": 42
+   "clones": 43
   },
   "enclawed/omcp": {
-   "clones": 238
+   "clones": 242
   },
   "enclawed/openshell-enclawed-sandbox": {
-   "clones": 47
+   "clones": 48
   },
   "enclawed/orcadev-enclawed": {
    "clones": 28
