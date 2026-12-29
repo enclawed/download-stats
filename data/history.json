@@ -6110,7 +6110,91 @@
   },
   {
    "day": "2026-12-28",
+   "source": "github:enclawed/audit-record-contract",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-28",
    "source": "github:enclawed/codenclawed-bench",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-28",
+   "source": "github:enclawed/crowdcode",
+   "metric": "clones",
+   "value": 4
+  },
+  {
+   "day": "2026-12-28",
+   "source": "github:enclawed/download-stats",
+   "metric": "clones",
+   "value": 28
+  },
+  {
+   "day": "2026-12-28",
+   "source": "github:enclawed/enclawed-code",
+   "metric": "clones",
+   "value": 24
+  },
+  {
+   "day": "2026-12-28",
+   "source": "github:enclawed/enclawed-code-benchmark-reproduction",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-12-28",
+   "source": "github:enclawed/enclawed-oss",
+   "metric": "clones",
+   "value": 11
+  },
+  {
+   "day": "2026-12-28",
+   "source": "github:enclawed/hpc-agentic-swarm-reproduction",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-12-28",
+   "source": "github:enclawed/lammps",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-28",
+   "source": "github:enclawed/mxc-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-28",
+   "source": "github:enclawed/omcp",
+   "metric": "clones",
+   "value": 1
+  },
+  {
+   "day": "2026-12-28",
+   "source": "github:enclawed/OpenShell",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-28",
+   "source": "github:enclawed/openshell-enclawed-sandbox",
+   "metric": "clones",
+   "value": 0
+  },
+  {
+   "day": "2026-12-28",
+   "source": "github:enclawed/orcadev-enclawed",
+   "metric": "clones",
+   "value": 2
+  },
+  {
+   "day": "2026-12-28",
+   "source": "github:enclawed/PCIexpress-KiCad",
    "metric": "clones",
    "value": 0
   },
@@ -6118,19 +6202,19 @@
    "day": "2026-12-28",
    "source": "npm:enclawed",
    "metric": "downloads",
-   "value": 0
+   "value": 25
   },
   {
    "day": "2026-12-28",
    "source": "npm:enclawed-code",
    "metric": "downloads",
-   "value": 0
+   "value": 50
   },
   {
    "day": "2026-12-28",
    "source": "npm:enclawed-crowdcode",
    "metric": "downloads",
-   "value": 0
+   "value": 13
   },
   {
    "day": "2026-12-29",
@@ -6139,5 +6223,5 @@
    "value": 0
   }
  ],
- "updated": "2026-12-29T01:50:57.790Z"
+ "updated": "2026-12-29T14:57:57.159Z"
 }
