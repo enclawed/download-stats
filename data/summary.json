@@ -1,45 +1,45 @@
 {
- "updated": "2026-12-29T23:33:26.903Z",
+ "updated": "2026-12-30T14:15:08.267Z",
  "since": "2026-05",
- "clones": 10210,
- "npmDownloads": 11508,
+ "clones": 10221,
+ "npmDownloads": 11565,
  "enclawedCode": {
-  "npmDownloads": 6382,
-  "clones": 520
+  "npmDownloads": 6412,
+  "clones": 529
  },
  "harnessClones": 90,
  "crowdcode": {
-  "npmDownloads": 6054,
-  "clones": 227
+  "npmDownloads": 6075,
+  "clones": 230
  },
- "omcpClones": 1703,
+ "omcpClones": 1706,
  "repos": {
   "enclawed/OpenShell": {
-   "clones": 6
+   "clones": 7
   },
   "enclawed/PCIexpress-KiCad": {
    "clones": 6
   },
   "enclawed/audit-record-contract": {
-   "clones": 1
+   "clones": 2
   },
   "enclawed/codenclawed-bench": {
    "clones": 0
   },
   "enclawed/crowdcode": {
-   "clones": 227
+   "clones": 230
   },
   "enclawed/download-stats": {
-   "clones": 468
+   "clones": 498
   },
   "enclawed/enclawed-code": {
-   "clones": 520
+   "clones": 529
   },
   "enclawed/enclawed-code-benchmark-reproduction": {
    "clones": 277
   },
   "enclawed/enclawed-oss": {
-   "clones": 3723
+   "clones": 3734
   },
   "enclawed/hpc-agentic-swarm-reproduction": {
    "clones": 90
@@ -51,13 +51,13 @@
    "clones": 43
   },
   "enclawed/omcp": {
-   "clones": 247
+   "clones": 250
   },
   "enclawed/openshell-enclawed-sandbox": {
    "clones": 48
   },
   "enclawed/orcadev-enclawed": {
-   "clones": 32
+   "clones": 37
   }
  },
  "notTracked": []
